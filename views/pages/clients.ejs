@@ -1,0 +1,15 @@
+<%- include("../partials/header") %>
+
+<h2>Clients List</h2>
+
+<ul>
+<% clients.forEach(c=>{ %>
+<li>
+<a href="/clients/<%= c._id %>">
+<%= c.name %> - <%= c.risk %>
+</a>
+</li>
+<% }) %>
+</ul>
+
+<%- include("../partials/footer") %>
